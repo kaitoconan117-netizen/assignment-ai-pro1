@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ASSIGNMENT AI PRO</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="shell">
+<header><div class="brand"><div class="logo">✦</div><div><h1>ASSIGNMENT AI PRO</h1><small>Academic intelligence workspace</small></div></div><span class="status">AI EDITION · v1.0</span></header>
+<section class="hero"><p class="eyebrow">YOUR ACADEMIC ASSISTANT</p><h2>Daripada tajuk kepada draf tugasan.</h2><p>Masukkan arahan, muat naik bahan kursus dan jana draf akademik dengan AI.</p></section>
+<div class="layout"><section class="panel"><h3>✍️ Maklumat tugasan</h3>
+<form id="form">
+<label>Tajuk tugasan *<textarea name="topic" required minlength="5" placeholder="Contoh: Manhaj Tarbawi dan Pengajaran daripada Peristiwa Pembukaan Kota Makkah"></textarea></label>
+<div class="two"><label>Subjek / kursus<input name="course" placeholder="Contoh: IDP 103"></label><label>Jenis tugasan<select name="kind"><option>Assignment lengkap</option><option>Esei akademik</option><option>Kajian ilmiah / mini research</option><option>Laporan</option><option>Jawapan peperiksaan</option><option>Isi pembentangan</option></select></label></div>
+<div class="two"><label>Panjang sasaran<select name="words"><option>500 patah perkataan</option><option>1000 patah perkataan</option><option selected>1500 patah perkataan</option><option>2000 patah perkataan</option><option>3000 patah perkataan</option><option>Mengikut arahan pensyarah</option></select></label><label>Tahap<select name="level"><option>Universiti / UiTM</option><option>Diploma</option><option>Ijazah Sarjana Muda</option><option>Sarjana</option></select></label></div>
+<div class="two"><label>Bahasa<select name="language"><option>Bahasa Melayu</option><option>English</option><option>Bahasa Arab</option></select></label><label>Format rujukan<select name="citation"><option>APA 7</option><option>Chicago</option><option>MLA</option><option>Tiada format khusus</option></select></label></div>
+<label>Arahan pensyarah / rubrik<textarea name="instructions" placeholder="Tampal soalan, pecahan markah, format dan kehendak pensyarah..."></textarea></label>
+<label class="check"><input type="checkbox" name="islamic" value="true"> Aktifkan Mod Pengajian Islam (al-Quran, hadis, turath)</label>
+<label>Muat naik bahan (PDF, DOCX atau TXT; maksimum 3 fail, 12 MB setiap satu)<input type="file" name="documents" id="documents" accept=".pdf,.docx,.txt" multiple></label>
+<button class="primary" id="generate">✦ Jana tugasan dengan AI</button>
+<p class="hint">Semak fakta, petikan dan rujukan sebelum menghantar tugasan. AI tidak menjamin ketepatan semua sumber.</p>
+</form></section>
+<aside class="panel side"><h3>Ruang kerja AI</h3><div class="tile"><b>📚 Academic writing</b><span>Struktur, hujah, analisis dan kesimpulan.</span></div><div class="tile"><b>☪️ Islamic studies mode</b><span>Penekanan pada ketepatan dalil dan sumber muktabar.</span></div><div class="tile"><b>📎 Document reader</b><span>Ekstrak teks daripada PDF, DOCX dan TXT.</span></div><div class="tile"><b>⬇️ Export</b><span>Muat turun hasil sebagai Word atau PDF.</span></div><div id="health" class="health">Memeriksa sambungan server…</div></aside></div>
+<section class="panel output" id="outputPanel" hidden><div class="outhead"><h3>Hasil tugasan</h3><div class="buttons"><button type="button" class="secondary" id="copy">Salin</button><button type="button" class="secondary" id="docx">Word</button><button type="button" class="secondary" id="pdf">PDF</button></div></div><textarea id="result" spellcheck="false"></textarea></section>
+<footer>ASSIGNMENT AI PRO · Draf akademik untuk disemak dan ditambah baik.</footer>
+</main><script src="/app.js"></script></body></html>
