@@ -6,7 +6,7 @@ import multer from 'multer';
 import rateLimit from 'express-rate-limit';
 import OpenAI from 'openai';
 import mammoth from 'mammoth';
-import pdfParse from 'pdf-parse';
+import pdf from "pdf-parse/lib/pdf-parse.js";
 import PDFDocument from 'pdfkit';
 import { Document, Packer, Paragraph, HeadingLevel } from 'docx';
 import { z } from 'zod';
